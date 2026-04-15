@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <title>Iframe </title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+        }
+        nav a {
+            text-decoration: none;
+            margin: 5px;
+            padding: 10px 15px;
+            background-color: #1abc9c;
+            color: white;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #16a085;
+        }
+        iframe {
+            width: 90%;
+            height: 500px;
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Iframe Demonstration</h1>
+        <p>Embedding Maps and External Pages </p>
+    </header>
+    <nav>
+        <a href="https://www.google.com/maps?q=Nagpur&output=embed" target="frame">
+            Show Map (Nagpur)
+        </a>
+        <a href="https://www.wikipedia.org" target="frame">
+            Open Wikipedia
+        </a>
+        <a href="https://www.example.com" target="frame">
+            Open Example Site
+        </a>
+    </nav>
+    <iframe name="frame" src="https://www.google.com/maps?q=Nagpur&output=embed">
+    </iframe>
+</body>
+</html>
